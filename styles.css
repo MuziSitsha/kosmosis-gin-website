@@ -17,6 +17,7 @@
   --radius-xl: 34px;
   --radius-lg: 24px;
   --radius-md: 18px;
+  --bubble-gap: 18px;
   --max-width: 1180px;
 }
 
@@ -329,7 +330,7 @@ main section,
 .info-grid,
 .about-grid {
   display: grid;
-  gap: 24px;
+  gap: var(--bubble-gap);
 }
 
 .grid-hero {
@@ -380,7 +381,8 @@ main section,
   min-height: 700px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: var(--bubble-gap);
   background:
     radial-gradient(circle at top right, rgba(201, 116, 68, 0.18), transparent 28%),
     radial-gradient(circle at left 18% bottom 18%, rgba(135, 150, 111, 0.18), transparent 26%),
@@ -399,7 +401,7 @@ main section,
 
 .hero-copy-top {
   display: grid;
-  gap: 20px;
+  gap: var(--bubble-gap);
   position: relative;
   z-index: 1;
 }
@@ -407,9 +409,11 @@ main section,
 .hero-about {
   display: grid;
   gap: 12px;
-  margin-top: 8px;
-  padding-top: 18px;
-  border-top: 1px solid rgba(82, 61, 38, 0.1);
+  padding: 22px 24px;
+  border-radius: 28px;
+  border: 1px solid rgba(82, 61, 38, 0.1);
+  background: linear-gradient(180deg, rgba(255, 251, 244, 0.9), rgba(244, 234, 215, 0.82));
+  box-shadow: 0 16px 36px rgba(72, 49, 28, 0.08);
 }
 
 .hero-about p {
@@ -457,6 +461,7 @@ main section,
   grid-template-columns: repeat(3, minmax(0, 1fr));
   position: relative;
   z-index: 1;
+  gap: var(--bubble-gap);
 }
 
 .fact-row {
@@ -466,8 +471,11 @@ main section,
 
 .fact-card,
 .hero-detail {
-  padding-top: 14px;
-  border-top: 1px solid rgba(82, 61, 38, 0.1);
+  padding: 20px 20px 18px;
+  border-radius: 26px;
+  border: 1px solid rgba(82, 61, 38, 0.1);
+  background: linear-gradient(180deg, rgba(255, 251, 244, 0.88), rgba(243, 233, 216, 0.78));
+  box-shadow: 0 14px 30px rgba(72, 49, 28, 0.07);
 }
 
 .hero-detail strong,
@@ -534,12 +542,14 @@ main section,
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(260px, 320px);
+  grid-template-columns: 1fr;
   grid-template-areas:
-    "bottles note"
-    "bottles service";
-  gap: 20px;
-  min-height: 100%;
+    "note"
+    "bottles"
+    "service";
+  gap: var(--bubble-gap);
+  min-height: auto;
+  align-content: start;
 }
 
 .panel-lite {
@@ -557,7 +567,7 @@ main section,
 
 .editorial-service {
   grid-area: service;
-  align-self: end;
+  align-self: start;
 }
 
 .editorial-note p,
@@ -571,10 +581,10 @@ main section,
 .editorial-bottle-group {
   grid-area: bottles;
   display: flex;
-  align-items: end;
+  align-items: stretch;
   justify-content: center;
-  gap: 22px;
-  padding: 34px 8px 8px;
+  gap: var(--bubble-gap);
+  padding: 2px 8px 0;
 }
 
 .editorial-bottle-card {
@@ -585,10 +595,10 @@ main section,
   border-radius: 30px;
   border: 1px solid rgba(82, 61, 38, 0.12);
   box-shadow: 0 24px 54px rgba(65, 44, 21, 0.12);
+  align-content: start;
 }
 
 .editorial-bottle-card-ethereal {
-  transform: translateY(28px);
   background: linear-gradient(180deg, rgba(255, 250, 244, 0.98), rgba(243, 227, 207, 0.92));
 }
 
@@ -663,6 +673,7 @@ main section,
 .editorial-bottle-copy {
   display: grid;
   gap: 8px;
+  align-content: start;
 }
 
 .editorial-bottle-copy strong,
@@ -726,7 +737,7 @@ main section,
 }
 
 .about-grid {
-  margin-top: 24px;
+  margin-top: var(--bubble-gap);
 }
 
 .about-story-section {
@@ -838,16 +849,17 @@ main section,
   background: linear-gradient(180deg, rgba(252, 248, 240, 0.97), rgba(237, 227, 209, 0.9));
 }
 
+.shop-main-panel-wide,
+.visit-main-panel-wide {
+  display: grid;
+  gap: var(--bubble-gap);
+}
+
 .shop-intro-note,
 .visit-note-panel {
   background:
     radial-gradient(circle at top right, rgba(176, 138, 78, 0.12), transparent 32%),
     linear-gradient(180deg, rgba(250, 245, 236, 0.98), rgba(239, 229, 213, 0.92));
-}
-
-.visit-main-panel-wide {
-  display: grid;
-  gap: 20px;
 }
 
 .visit-inline-details {
@@ -877,7 +889,7 @@ main section,
 }
 
 .visit-info-section {
-  padding-top: 18px;
+  padding-top: var(--bubble-gap);
 }
 
 .home-product-grid {
@@ -979,11 +991,7 @@ main section,
   }
 
   .editorial-stage {
-    grid-template-columns: 1fr;
-    grid-template-areas:
-      "note"
-      "bottles"
-      "service";
+    gap: var(--bubble-gap);
   }
 
   .editorial-note,
@@ -1045,13 +1053,13 @@ main section,
   }
 
   .editorial-topline {
-    gap: 8px;
+    gap: var(--bubble-gap);
   }
 
   .editorial-bottle-group {
     flex-direction: column;
     align-items: stretch;
-    padding-top: 8px;
+    padding-top: 4px;
   }
 
   .editorial-bottle-card,
