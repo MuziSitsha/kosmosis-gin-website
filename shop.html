@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kosmosis Gin | Shop</title>
+  <meta name="description" content="Shop the current Kosmosis Gin collection: Ethereal and Ambrosial.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="age-locked">
+  <div class="age-gate" id="ageGate" aria-labelledby="ageGateTitle" aria-describedby="ageGateText">
+    <div class="age-card">
+      <span class="eyebrow">18+ Entry</span>
+      <h1 class="display-word" id="ageGateTitle">Kosmosis</h1>
+      <p id="ageGateText">Please confirm that you are of legal drinking age before entering the Kosmosis world.</p>
+      <div class="age-actions">
+        <button class="button" type="button" id="enterSite">18+</button>
+        <button class="ghost-button" type="button" id="leaveSite">No</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <header class="site-header" id="siteHeader">
+      <div class="nav-wrap">
+        <nav class="nav-group" aria-label="Primary">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link active" href="shop.html">Shop</a>
+          <a class="nav-link" href="visit.html">Visit And Follow</a>
+        </nav>
+
+        <a class="brand-lockup" href="index.html" aria-label="Kosmosis Gin home">
+          <span class="brand-name">Kosmosis</span>
+          <span class="brand-tag">Crafted In Harmony</span>
+        </a>
+
+        <div class="nav-actions">
+          <a class="menu-button" href="index.html">Home</a>
+          <a class="button" href="shop.html">Shop</a>
+          <a class="ghost-button" href="visit.html">Visit And Follow</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-intro shop-intro">
+        <div class="section-wrap split-grid shop-intro-grid">
+          <article class="panel reveal shop-intro-copy">
+            <span class="eyebrow">Shop</span>
+            <h1 class="page-title">Two expressions, one unmistakable house style.</h1>
+            <p class="lede">Ethereal opens with lifted seasonal citrus and warm spice, while Ambrosial moves in a greener direction with basil, polish, and a cleaner modern edge.</p>
+          </article>
+          <aside class="panel reveal shop-intro-note">
+            <div class="atmosphere-quote">Choose the room: radiant citrus composure or cool basil-led depth.</div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <div class="section-wrap product-grid">
+          <article class="product-card reveal product-card-ethereal">
+            <div class="product-copy">
+              <div class="product-top">
+                <div>
+                  <span class="eyebrow">Expression One</span>
+                  <h3>Ethereal</h3>
+                </div>
+                <div class="price-tag">Price<strong>R450</strong></div>
+              </div>
+              <p>Our Ethereal flavour is a seasonal interpretation, offering a celestial blend of nine vapour-infused botanicals. The triple distillation process, followed by a lengthy resting period, reveals a distinct citrus profile layered with earthy herbal depth and warm, subtle spice, ascending into a clean, expansive finish that feels both complex and elegantly weightless.</p>
+              <div class="meta-pills">
+                <span class="meta-pill">750ml</span>
+                <span class="meta-pill">43% ABV</span>
+                <span class="meta-pill">Seasonal Release</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal product-card-ambrosial">
+            <div class="product-copy">
+              <div class="product-top">
+                <div>
+                  <span class="eyebrow">Expression Two</span>
+                  <h3>Ambrosial</h3>
+                </div>
+                <div class="price-tag">Price<strong>R450</strong></div>
+              </div>
+              <p>Our Ambrosial flavour represents a modern, innovative twist on classic gin, enhanced with a fresh basil infusion created through vacuum distillation. This method allows us to extract a fresh basil taste and aroma, resulting in a delightful finish that showcases the artistry of distillation and our dedication to luxury and perfection.</p>
+              <div class="meta-pills">
+                <span class="meta-pill">750ml</span>
+                <span class="meta-pill">43% ABV</span>
+                <span class="meta-pill">Vacuum Distilled Basil</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-wrap">
+        <div>Kosmosis Gin</div>
+        <div class="footer-note">Alcohol abuse is dangerous to your health. Not for sale to persons under the age of 18.</div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

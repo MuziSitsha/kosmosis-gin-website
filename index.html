@@ -3,129 +3,160 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kosmosis Gin</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Jost:wght@300;400;600&display=swap" rel="stylesheet">
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Jost', sans-serif;
-      background-color: #F4EFE3; /* beige */
-      color: #333;
-    }
-    header {
-      position: sticky;
-      top: 0;
-      background: rgba(244,239,227,0.9);
-      backdrop-filter: blur(6px);
-      padding: 1rem;
-      text-align: center;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.5rem;
-    }
-    section {
-      padding: 4rem 2rem;
-      max-width: 1000px;
-      margin: auto;
-    }
-    h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 2rem;
-      margin-bottom: 1rem;
-    }
-    .shop {
-      display: flex;
-      gap: 2rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-    .product {
-      background: white;
-      border: 1px solid #ddd;
-      padding: 2rem;
-      width: 300px;
-      text-align: center;
-    }
-    .product h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.5rem;
-      margin: 1rem 0;
-    }
-    .product p {
-      font-size: 0.95rem;
-      line-height: 1.4;
-    }
-    footer {
-      background: #222;
-      color: #eee;
-      padding: 2rem;
-      text-align: center;
-    }
-    footer a {
-      color: #eee;
-      text-decoration: none;
-    }
-    .map {
-      margin: 1rem 0;
-    }
-    .disclaimer {
-      font-size: 0.8rem;
-      margin-top: 1rem;
-    }
-    .photo-slot {
-      height: 250px;
-      background: #ddd;
-      margin: 2rem 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-style: italic;
-      color: #555;
-    }
-  </style>
+  <title>Kosmosis Gin | Landing</title>
+  <meta name="description" content="Kosmosis Gin is a premium gin brand shaped by cosmic order, botanical balance, and a refined Johannesburg atmosphere.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-
-<header>
-  Kosmosis Gin
-</header>
-
-<section id="about">
-  <h2>About Us</h2>
-  <p>Kosmosis is inspired by the word "Kosmos," which signifies order and harmony, reflecting the belief that the universe embodies perfection and is the opposite of chaos. Rooted in this philosophy, our small-batch, hand-crafted gin blends traditional craftsmanship with daring creativity, resulting in an unparalleled sensory experience that captivates with its celestial allure.</p>
-</section>
-
-<section id="shop">
-  <h2>Shop</h2>
-  <div class="shop">
-    <div class="product">
-      <h3>Ethereal</h3>
-      <p>Our Ethereal flavour is a seasonal interpretation, offering a celestial blend of nine vapour-infused botanicals. The triple distillation process, followed by a lengthy resting period, reveals a distinct citrus profile layered with earthy herbal depth and warm, subtle spice, ascending into a clean, expansive finish that feels both complex and elegantly weightless.</p>
-      <p><strong>750ml · 43% ABV · R450</strong></p>
-    </div>
-    <div class="product">
-      <h3>Ambrosial</h3>
-      <p>Our Ambrosial flavour represents a modern, innovative twist on classic gin, enhanced with a fresh basil infusion created through vacuum distillation. This method allows us to extract a fresh basil taste and aroma, resulting in a delightful finish that showcases the artistry of distillation and our dedication to luxury and perfection.</p>
-      <p><strong>750ml · 43% ABV · R450</strong></p>
+<body class="age-locked">
+  <div class="age-gate" id="ageGate" aria-labelledby="ageGateTitle" aria-describedby="ageGateText">
+    <div class="age-card">
+      <span class="eyebrow">18+ Entry</span>
+      <h1 class="display-word" id="ageGateTitle">Kosmosis</h1>
+      <p id="ageGateText">Please confirm that you are of legal drinking age before entering the Kosmosis world.</p>
+      <div class="age-actions">
+        <button class="button" type="button" id="enterSite">18+</button>
+        <button class="ghost-button" type="button" id="leaveSite">No</button>
+      </div>
     </div>
   </div>
-</section>
 
-<section id="photos">
-  <h2>Photography</h2>
-  <div class="photo-slot">[ Lifestyle photo placeholder ]</div>
-  <div class="photo-slot">[ Distillery photo placeholder ]</div>
-  <div class="photo-slot">[ Bottle close-up placeholder ]</div>
-</section>
+  <div class="site-shell">
+    <header class="site-header" id="siteHeader">
+      <div class="nav-wrap">
+        <nav class="nav-group" aria-label="Primary">
+          <a class="nav-link active" href="#top">Home</a>
+        </nav>
 
-<footer>
-  <div class="map">
-    <!-- Embed Google Maps iframe -->
-    <iframe src="https://share.google/iawfEWXWOMaaNpNip" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        <a class="brand-lockup" href="index.html" aria-label="Kosmosis Gin home">
+          <span class="brand-name">Kosmosis</span>
+          <span class="brand-tag">Crafted In Harmony</span>
+        </a>
+
+        <div class="nav-actions">
+          <a class="menu-button" href="index.html">Home</a>
+          <a class="button" href="shop.html">Shop</a>
+          <a class="ghost-button" href="visit.html">Visit And Follow</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="section-wrap grid-hero">
+          <article class="hero-copy panel reveal">
+            <div class="hero-copy-top">
+              <span class="eyebrow">Warm Cream, Terracotta, Sage, Antique Gold</span>
+              <h1 class="hero-title">
+                <span>Premium gin</span>
+                <span>for evenings with</span>
+                <span>real presence.</span>
+              </h1>
+              <p class="lede">Kosmosis lives in a warmer, more refined atmosphere: candlelit hospitality, polished glass, citrus oils in the air, the hush of a premium pour, and a ritual that feels unmistakably composed.</p>
+              <div class="hero-about" id="about-us">
+                <span class="eyebrow">About Us</span>
+                <p>Kosmosis is inspired by the word 'Kosmos,' which signifies order and harmony, reflecting the belief that the universe embodies perfection and is the opposite of chaos. Rooted in this philosophy, our premium, hand-crafted gin blends traditional craftsmanship with daring creativity, resulting in an unparalleled sensory experience that captivates with its celestial allure.</p>
+              </div>
+            </div>
+
+            <div class="hero-details">
+              <div class="hero-detail">
+                <strong>Atmosphere</strong>
+                <span>Warm candlelight, textured glass, restrained luxury, and botanical depth.</span>
+              </div>
+              <div class="hero-detail">
+                <strong>Signature</strong>
+                <span>Elegant, grounded, and crafted for people who want something more memorable than the obvious shelf choice.</span>
+              </div>
+              <div class="hero-detail">
+                <strong>Crafted Here</strong>
+                <span>Johannesburg Distilling Company with a premium point of view.</span>
+              </div>
+            </div>
+          </article>
+
+          <aside class="landing-display editorial-display reveal">
+            <div class="editorial-glow" aria-hidden="true"></div>
+            <div class="editorial-topline">
+              <span>Johannesburg Distilling Company</span>
+              <span>Premium Hosting Atmosphere</span>
+            </div>
+            <div class="editorial-stage">
+              <article class="editorial-note panel-lite">
+                <span class="eyebrow">Evening Ritual</span>
+                <p>Kosmosis is built for a room with amber light, clean glassware, dressed citrus, and a pour that feels deliberate from first impression to finish.</p>
+              </article>
+
+              <div class="editorial-bottle-group" aria-label="Kosmosis expressions">
+                <article class="editorial-bottle-card editorial-bottle-card-ethereal">
+                  <div class="editorial-bottle-silhouette">
+                    <span class="editorial-bottle-cap"></span>
+                    <span class="editorial-bottle-neck"></span>
+                    <span class="editorial-bottle-body"></span>
+                    <span class="editorial-bottle-label">Ethereal</span>
+                  </div>
+                  <div class="editorial-bottle-copy">
+                    <strong>Ethereal</strong>
+                    <span>Seasonal citrus lifted by spice and herbal structure.</span>
+                  </div>
+                </article>
+
+                <article class="editorial-bottle-card editorial-bottle-card-ambrosial">
+                  <div class="editorial-bottle-silhouette">
+                    <span class="editorial-bottle-cap"></span>
+                    <span class="editorial-bottle-neck"></span>
+                    <span class="editorial-bottle-body"></span>
+                    <span class="editorial-bottle-label">Ambrosial</span>
+                  </div>
+                  <div class="editorial-bottle-copy">
+                    <strong>Ambrosial</strong>
+                    <span>Fresh basil depth with a cooler, more modern finish.</span>
+                  </div>
+                </article>
+              </div>
+
+              <article class="editorial-service panel-lite">
+                <span class="eyebrow">Preferred Serve</span>
+                <p>Long stem, clear ice, restrained garnish, and enough space for the botanicals to open without noise.</p>
+              </article>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page-section about-story-section">
+        <div class="section-wrap">
+          <div class="about-grid">
+            <article class="panel reveal story-panel story-panel-large">
+              <span class="eyebrow">Philosophy</span>
+              <h2>Order over chaos, poured with warmth.</h2>
+              <p>Kosmosis blends traditional craftsmanship with bold experimentation, resulting in a premium gin experience that feels calm, composed, intimate, and memorable. The world around the bottle is meant to feel inviting, elevated, and distinct from the cold minimalism used by competitors.</p>
+            </article>
+            <article class="panel reveal story-panel">
+              <span class="eyebrow">Johannesburg Identity</span>
+              <h2>Grounded in place, refined in tone.</h2>
+              <p>The Johannesburg connection gives the brand its energy and polish, while Johannesburg Distilling Company anchors the liquid in real craft rather than abstract styling.</p>
+            </article>
+            <article class="panel reveal story-panel accent-panel">
+              <span class="eyebrow">Atmosphere</span>
+              <h2>Not clinical. Not generic. Intimate, rich, and premium.</h2>
+              <p>The mood is warm hosting, amber light, dressed serves, botanical freshness, and elegant confidence. Kosmosis is designed to stand apart through feeling, not noise.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-wrap">
+        <div>Kosmosis Gin</div>
+        <div class="footer-note">Alcohol abuse is dangerous to your health. Not for sale to persons under the age of 18.</div>
+      </div>
+    </footer>
   </div>
-  <p>Distillery Address: Johannesburg Distilling Company</p>
-  <p><a href="https://www.instagram.com/kosmosis_gin" target="_blank">@kosmosis_gin</a></p>
-  <p class="disclaimer">Alcohol abuse is dangerous to your health. Not for sale to persons under the age of 18.</p>
-</footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
