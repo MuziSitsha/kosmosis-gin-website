@@ -4,6 +4,7 @@
   var leaveSite = document.getElementById('leaveSite');
   var siteHeader = document.getElementById('siteHeader');
   var storageKey = 'kosmosis-age-confirmed';
+  var homePage = 'index.html';
   var storedAge = null;
 
   function unlockSite() {
@@ -29,6 +30,11 @@
       try {
         window.sessionStorage.setItem(storageKey, 'true');
       } catch (error) {
+      }
+
+      if (!window.location.pathname.endsWith('/' + homePage) && !window.location.pathname.endsWith(homePage)) {
+        window.location.href = homePage;
+        return;
       }
 
       unlockSite();
